@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promo Jasa Website & Aplikasi Toko</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: #fff;
+    min-height: 100vh;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    padding: 40px 20px 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,200,0,0.08) 0%, transparent 60%);
+    animation: pulse 4s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+
+  .badge {
+    display: inline-block;
+    background: #ff6b00;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    position: relative;
+  }
+
+  .hero h1 span {
+    color: #ffc300;
+  }
+
+  .hero p {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 30px;
+    position: relative;
+  }
+
+  .price-box {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,195,0,0.3);
+    border-radius: 16px;
+    padding: 24px;
+    display: inline-block;
+    position: relative;
+    min-width: 240px;
+  }
+
+  .price-old {
+    font-size: 14px;
+    color: #888;
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+
+  .price-new {
+    font-size: 42px;
+    font-weight: 900;
+    color: #ffc300;
+    line-height: 1;
+  }
+
+  .price-new span {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .price-note {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 6px;
+  }
+
+  .quota {
+    background: #ff3b30;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 12px;
+    animation: blink 1.5s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffc300;
+    margin-bottom: 6px;
+    text-align: center;
+  }
+
+  .section-sub {
+    font-size: 12px;
+    color: #888;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .feature-card {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 14px;
+    padding: 18px 14px;
+    text-align: center;
+    transition: border-color 0.3s;
+  }
+
+  .feature-card:hover {
+    border-color: #ffc300;
+  }
+
+  .feature-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .feature-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .feature-desc {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.5;
+  }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #333, transparent);
+    margin: 0 20px;
+  }
+
+  .cocok-section {
+    padding: 40px 20px;
+    background: #0d0d0d;
+  }
+
+  .tags-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .tag {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: #ccc;
+    font-size: 12px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .tag span {
+    font-size: 16px;
+  }
+
+  .cta-section {
+    padding: 40px 20px 60px;
+    text-align: center;
+    background: linear-gradient(180deg, #0a0a0a 0%, #0f1f40 100%);
+  }
+
+  .cta-title {
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+
+  .cta-title span { color: #ffc300; }
+
+  .cta-sub {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 28px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: #25D366;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 16px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 30px rgba(37,211,102,0.3);
+  }
+
+  .cta-number {
+    font-size: 13px;
+    color: #aaa;
+    margin-top: 8px;
+  }
+
+  .cta-number strong {
+    color: #ffc300;
+    font-size: 15px;
+  }
+
+  .footer-note {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">🔥 Promo Terbatas</div>
+  <h1>Website & Aplikasi Toko<br><span>Siap Pakai, Harga Hemat!</span></h1>
+  <p>Digitalkan usaha Anda sekarang — cepat, mudah, terjangkau</p>
+
+  <div class="price-box">
+    <div class="price-old">Harga Normal Rp 2.500.000</div>
+    <div class="price-new"><span>Rp</span> 250.000</div>
+    <div class="price-note">sudah termasuk semua fitur</div>
+    <div class="quota">⚡ Sisa kuota: 25 orang</div>
+  </div>
+</div>
+
+<!-- FITUR -->
+<div class="section">
+  <div class="section-title">Fitur Lengkap Yang Anda Dapat</div>
+  <div class="section-sub">Semua dalam satu aplikasi, bisa dibuka lewat HP</div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <div class="feature-title">Dashboard Omzet</div>
+      <div class="feature-desc">Pantau pemasukan & transaksi harian secara real-time</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📦</div>
+      <div class="feature-title">Manajemen Stok</div>
+      <div class="feature-desc">Kelola stok barang, notif otomatis saat stok hampir habis</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🛒</div>
+      <div class="feature-title">Toko Online</div>
+      <div class="feature-desc">Halaman produk siap jualan, bisa dibagikan ke pelanggan</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🧾</div>
+      <div class="feature-title">Sistem Order</div>
+      <div class="feature-desc">Terima & kelola pesanan masuk dengan mudah</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚚</div>
+      <div class="feature-title">Kelola Pengiriman</div>
+      <div class="feature-desc">Atur status kirim & lacak pengiriman ke pelanggan</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💰</div>
+      <div class="feature-title">Laporan Keuangan</div>
+      <div class="feature-desc">Rekap otomatis harian, mingguan & bulanan</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🏷️</div>
+      <div class="feature-title">Kelola Harga</div>
+      <div class="feature-desc">Update harga produk kapan saja dengan mudah</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⚙️</div>
+      <div class="feature-title">Custom Sesuai Usaha</div>
+      <div class="feature-desc">Fitur disesuaikan dengan kebutuhan bisnis Anda</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- COCOK UNTUK -->
+<div class="cocok-section">
+  <div class="section-title">Cocok Untuk Semua Usaha</div>
+  <div class="section-sub">Apapun jenis bisnis Anda, kami siap bantu</div>
+  <div class="tags-wrap">
+    <div class="tag"><span>🛒</span> Sembako</div>
+    <div class="tag"><span>🍜</span> Kuliner</div>
+    <div class="tag"><span>👗</span> Fashion</div>
+    <div class="tag"><span>👕</span> Laundry</div>
+    <div class="tag"><span>🔧</span> Bengkel</div>
+    <div class="tag"><span>💊</span> Apotek</div>
+    <div class="tag"><span>🏪</span> Distributor</div>
+    <div class="tag"><span>🤝</span> Koperasi</div>
+    <div class="tag"><span>📦</span> UMKM</div>
+    <div class="tag"><span>✂️</span> Salon</div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="cta-title">Jangan Sampai<br><span>Kehabisan Kuota!</span></div>
+  <div class="cta-sub">Harga promo hanya untuk 25 orang pertama.<br>Setelah itu harga kembali normal.</div>
+
+  <a class="cta-btn" href="https://wa.me/6283871666136?text=Halo,%20saya%20mau%20pesan%20website%20toko%20promo%20Rp%20250.000">
+    💬 Chat WhatsApp Sekarang
+  </a>
+
+  <div class="cta-number">Atau hubungi langsung:<br><strong>0838-7166-6136</strong></div>
+  <div class="cta-number" style="margin-top:8px;">✅ Konsultasi GRATIS &nbsp;|&nbsp; ✅ Gratis Revisi</div>
+
+  <div class="footer-note">© 2025 Jasa Website & Aplikasi Toko · Melayani seluruh Indonesia</div>
+</div>
+
+</body>
+</html>
